@@ -1,0 +1,101 @@
+dataset,seed,variant,ap
+Cardio,0,baseline 0.5/0.5,0.8842642558329934
+Cardio,0,A rank-average,0.8529329090035275
+Cardio,0,C top-5 balls,0.8797810043368748
+Cardio,0,B confidence,0.891834031033895
+Cardio,0,D shrunk-CV,0.885194656520974
+Cardio,1,baseline 0.5/0.5,0.9037865180943885
+Cardio,1,A rank-average,0.8816559709819874
+Cardio,1,C top-5 balls,0.9039079630850742
+Cardio,1,B confidence,0.9077324284242652
+Cardio,1,D shrunk-CV,0.9039604390582645
+Cardio,2,baseline 0.5/0.5,0.9249020016570821
+Cardio,2,A rank-average,0.8711294781532195
+Cardio,2,C top-5 balls,0.9011811482695112
+Cardio,2,B confidence,0.9299649933337009
+Cardio,2,D shrunk-CV,0.9275725822474936
+Cardio,3,baseline 0.5/0.5,0.9260628259727011
+Cardio,3,A rank-average,0.9218884114419844
+Cardio,3,C top-5 balls,0.9046175691765401
+Cardio,3,B confidence,0.9251772000416173
+Cardio,3,D shrunk-CV,0.9260628259727011
+Cardio,4,baseline 0.5/0.5,0.9441849573844812
+Cardio,4,A rank-average,0.9184908873603267
+Cardio,4,C top-5 balls,0.9313365239863699
+Cardio,4,B confidence,0.9448597615390869
+Cardio,4,D shrunk-CV,0.9441849573844812
+HCV,0,baseline 0.5/0.5,0.8566604895492733
+HCV,0,A rank-average,0.8285511401518095
+HCV,0,C top-5 balls,0.8230302279128517
+HCV,0,B confidence,0.8607840563828704
+HCV,0,D shrunk-CV,0.8473299489200148
+HCV,1,baseline 0.5/0.5,0.7656131852887306
+HCV,1,A rank-average,0.758788558219339
+HCV,1,C top-5 balls,0.6981204911711951
+HCV,1,B confidence,0.7485590744243112
+HCV,1,D shrunk-CV,0.7656131852887306
+HCV,2,baseline 0.5/0.5,0.7609975355006096
+HCV,2,A rank-average,0.681067915566469
+HCV,2,C top-5 balls,0.7429488734710471
+HCV,2,B confidence,0.7795995761875267
+HCV,2,D shrunk-CV,0.7609975355006096
+HCV,3,baseline 0.5/0.5,0.7006591795561805
+HCV,3,A rank-average,0.591759980276426
+HCV,3,C top-5 balls,0.7005063535451337
+HCV,3,B confidence,0.6561347648955584
+HCV,3,D shrunk-CV,0.7006591795561805
+HCV,4,baseline 0.5/0.5,0.6683589136629507
+HCV,4,A rank-average,0.5636067058523002
+HCV,4,C top-5 balls,0.6474880129200646
+HCV,4,B confidence,0.610214033780019
+HCV,4,D shrunk-CV,0.6529364636148725
+Glass,0,baseline 0.5/0.5,0.8060865060865061
+Glass,0,A rank-average,0.8001737196859149
+Glass,0,C top-5 balls,0.8060865060865061
+Glass,0,B confidence,0.7960868283448927
+Glass,0,D shrunk-CV,0.8047138047138047
+Glass,1,baseline 0.5/0.5,0.9658119658119657
+Glass,1,A rank-average,0.9722222222222223
+Glass,1,C top-5 balls,0.9658119658119657
+Glass,1,B confidence,0.9658119658119657
+Glass,1,D shrunk-CV,0.9658119658119657
+Glass,2,baseline 0.5/0.5,0.9598765432098766
+Glass,2,A rank-average,0.9252525252525254
+Glass,2,C top-5 balls,0.9598765432098766
+Glass,2,B confidence,0.9291747888239117
+Glass,2,D shrunk-CV,0.9419191919191918
+Glass,3,baseline 0.5/0.5,0.9575757575757575
+Glass,3,A rank-average,0.9674523007856342
+Glass,3,C top-5 balls,0.9575757575757575
+Glass,3,B confidence,0.9575757575757575
+Glass,3,D shrunk-CV,0.9575757575757575
+Glass,4,baseline 0.5/0.5,0.9722222222222223
+Glass,4,A rank-average,0.9658119658119659
+Glass,4,C top-5 balls,0.9722222222222223
+Glass,4,B confidence,0.9888888888888889
+Glass,4,D shrunk-CV,0.9888888888888889
+Ionosphere,0,baseline 0.5/0.5,0.9659627427526034
+Ionosphere,0,A rank-average,0.9395711278658923
+Ionosphere,0,C top-5 balls,0.9556700207688874
+Ionosphere,0,B confidence,0.9622733451020121
+Ionosphere,0,D shrunk-CV,0.9708329479703424
+Ionosphere,1,baseline 0.5/0.5,0.9826823630308918
+Ionosphere,1,A rank-average,0.9709856177593753
+Ionosphere,1,C top-5 balls,0.9825082546481867
+Ionosphere,1,B confidence,0.9775276388318463
+Ionosphere,1,D shrunk-CV,0.9865768202879597
+Ionosphere,2,baseline 0.5/0.5,0.9246347619326454
+Ionosphere,2,A rank-average,0.944968666127473
+Ionosphere,2,C top-5 balls,0.9103665211612368
+Ionosphere,2,B confidence,0.9009384065149386
+Ionosphere,2,D shrunk-CV,0.9333819428156034
+Ionosphere,3,baseline 0.5/0.5,0.9592100447942017
+Ionosphere,3,A rank-average,0.9697334044954014
+Ionosphere,3,C top-5 balls,0.9626555675243296
+Ionosphere,3,B confidence,0.9414306693161731
+Ionosphere,3,D shrunk-CV,0.9646903539861723
+Ionosphere,4,baseline 0.5/0.5,0.9413655995747187
+Ionosphere,4,A rank-average,0.9754143998206899
+Ionosphere,4,C top-5 balls,0.9298848530741438
+Ionosphere,4,B confidence,0.9335127798484546
+Ionosphere,4,D shrunk-CV,0.9605730895622051

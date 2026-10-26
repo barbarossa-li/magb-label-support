@@ -1,0 +1,43 @@
+dataset,seed,variant,model,train_n,test_n,train_positive,test_positive,flags,auc,ap
+APS exploratory,0,Median only,GB Combined,1500,16000,25,375,0,0.9821213013333333,0.6563361816817899
+APS exploratory,0,Median only,GB Ball only,1500,16000,25,375,0,0.9810046293333333,0.5898735853650687
+APS exploratory,0,Median only,Random forest,1500,16000,25,375,0,0.987446186666667,0.7167824888979234
+APS exploratory,0,Median + missing flags,GB Combined,1500,16000,25,375,62,0.9791836159999999,0.6195048465229009
+APS exploratory,0,Median + missing flags,GB Ball only,1500,16000,25,375,62,0.9746263039999999,0.5595610822181907
+APS exploratory,0,Median + missing flags,Random forest,1500,16000,25,375,62,0.9860612266666667,0.7083803698590624
+SECOM exploratory,0,Median only,GB Combined,1096,471,78,26,0,0.44347450302506486,0.050693470763925184
+SECOM exploratory,0,Median only,GB Ball only,1096,471,78,26,0,0.393085566119274,0.044790045899559996
+SECOM exploratory,0,Median only,Random forest,1096,471,78,26,0,0.5115384615384615,0.05523085734735862
+SECOM exploratory,0,Median + missing flags,GB Combined,1096,471,78,26,52,0.502333621434745,0.05451163061815726
+SECOM exploratory,0,Median + missing flags,GB Ball only,1096,471,78,26,52,0.4346585998271391,0.06054210780076476
+SECOM exploratory,0,Median + missing flags,Random forest,1096,471,78,26,52,0.4645635263612792,0.05289764062994021
+Cervical biopsy held out,0,Median only,GB Combined,600,258,38,17,0,0.5878691725652917,0.10773827683472334
+Cervical biopsy held out,0,Median only,GB Ball only,600,258,38,17,0,0.5812789846228948,0.11043422265139408
+Cervical biopsy held out,0,Median only,Random forest,600,258,38,17,0,0.5905540639492312,0.129996450777455
+Cervical biopsy held out,0,Median + missing flags,GB Combined,600,258,38,17,21,0.6530388088845497,0.12375613561714513
+Cervical biopsy held out,0,Median + missing flags,GB Ball only,600,258,38,17,21,0.6845252623871126,0.22908964363543566
+Cervical biopsy held out,0,Median + missing flags,Random forest,600,258,38,17,21,0.6476690261166708,0.1326570701696557
+Cervical biopsy held out,1,Median only,GB Combined,600,258,38,17,0,0.5772516475469855,0.09233543323419022
+Cervical biopsy held out,1,Median only,GB Ball only,600,258,38,17,0,0.5979985355137906,0.10500951392512117
+Cervical biopsy held out,1,Median only,Random forest,600,258,38,17,0,0.5726141078838174,0.12866018673045002
+Cervical biopsy held out,1,Median + missing flags,GB Combined,600,258,38,17,21,0.543812545765194,0.08425196058579146
+Cervical biopsy held out,1,Median + missing flags,GB Ball only,600,258,38,17,21,0.6448620942152794,0.10343829034303545
+Cervical biopsy held out,1,Median + missing flags,Random forest,600,258,38,17,21,0.6050768855259946,0.09253927328779225
+Cervical biopsy held out,2,Median only,GB Combined,600,258,38,17,0,0.6092262631193556,0.13705581851685944
+Cervical biopsy held out,2,Median only,GB Ball only,600,258,38,17,0,0.6145960458872346,0.13494633264036854
+Cervical biopsy held out,2,Median only,Random forest,600,258,38,17,0,0.7237002684891384,0.19694825279460965
+Cervical biopsy held out,2,Median + missing flags,GB Combined,600,258,38,17,21,0.614351964852331,0.15709979406566277
+Cervical biopsy held out,2,Median + missing flags,GB Ball only,600,258,38,17,21,0.6368074200634611,0.13096485092892168
+Cervical biopsy held out,2,Median + missing flags,Random forest,600,258,38,17,21,0.7427385892116183,0.2153753213845834
+Cervical biopsy held out,3,Median only,GB Combined,600,258,38,17,0,0.7163778374420308,0.1894358954197717
+Cervical biopsy held out,3,Median only,GB Ball only,600,258,38,17,0,0.6560898218208444,0.19468372918698626
+Cervical biopsy held out,3,Median only,Random forest,600,258,38,17,0,0.7051501098364656,0.1742056396462544
+Cervical biopsy held out,3,Median + missing flags,GB Combined,600,258,38,17,21,0.7603124237246766,0.18102826900038846
+Cervical biopsy held out,3,Median + missing flags,GB Ball only,600,258,38,17,21,0.7261410788381742,0.1490651403739949
+Cervical biopsy held out,3,Median + missing flags,Random forest,600,258,38,17,21,0.7337075909201854,0.1957059539251778
+Cervical biopsy held out,4,Median only,GB Combined,600,258,38,17,0,0.5711496216743959,0.09270786732675759
+Cervical biopsy held out,4,Median only,GB Ball only,600,258,38,17,0,0.6016597510373444,0.1193169628553976
+Cervical biopsy held out,4,Median only,Random forest,600,258,38,17,0,0.5767634854771785,0.1007346467226364
+Cervical biopsy held out,4,Median + missing flags,GB Combined,600,258,38,17,21,0.6641444959726629,0.10248691039755102
+Cervical biopsy held out,4,Median + missing flags,GB Ball only,600,258,38,17,21,0.6106907493287772,0.17440513649138184
+Cervical biopsy held out,4,Median + missing flags,Random forest,600,258,38,17,21,0.5953136441298511,0.11179517165163545

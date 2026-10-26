@@ -1,0 +1,14 @@
+{
+  "v3/aps421.zip": {
+    "sha256": "5504d0402f54faaf97ac0ca085a621645763f5cfea2eb29c592b057d43d4db89",
+    "bytes": 56618034
+  },
+  "v3/odds_raw/thyroid.mat": {
+    "sha256": "49155d7861b977e90808faf68343ff67a67f63090c2744d514dbb67ac68e7e33",
+    "bytes": 39704
+  },
+  "v3/odds_raw/satimage2.mat": {
+    "sha256": "95c37a07cea2cb201f6900d14f521510e10b6b2f0074c06ac46d3157440ec67b",
+    "bytes": 181220
+  }
+}
