@@ -1,3 +1,11 @@
+# Granular-ball research — Ball Q and historical MAGB-LS
+
+## Current study: Ball Q (V23)
+
+**Contextual Anomaly Detection via Granular-Ball Reference Sharing and Object-Level Scoring.** The [V23 reproduction release](ball_q/v23/README.md) contains code, pinned source information, derived evidence, SHA-256 checks and reproducible entry points. The repository name is historical; the earlier MAGB-LS study below remains intact and is not the current evaluation.
+
+---
+
 # MAGB-LS: Minority-Aware Granular-Ball Label-Support for Rare-Outcome Prediction
 
 Source code and per-draw aggregate results for the manuscript

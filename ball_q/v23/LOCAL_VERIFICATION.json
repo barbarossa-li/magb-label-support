@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "manifest_files": 493,
+  "historical_primary_vectors": 316,
+  "historical_timing_vectors": 96,
+  "historical_timing_repetitions": 288,
+  "qcad_compatible_vectors": 4,
+  "qcad_objects": 22294,
+  "v21_primary": {
+    "vectors": 336,
+    "score_occurrences": 1754718,
+    "archive_comparisons": 230,
+    "archive_exact": 230,
+    "geometry_sources": 8,
+    "strict_certified_singleton_groups": 37,
+    "strict_certified_groups": 37,
+    "pairs": 24008700,
+    "certified_pairs": 2333373,
+    "capacity_rechecks": 48,
+    "all_checks_passed": true
+  },
+  "flow_paired_conditions": 56,
+  "flow_vectors": 280,
+  "flow_max_abs_metric_error": 3.3306690738754696e-16,
+  "flow_author_manifest_matches": 28,
+  "budget_archived_metric_rows": 180,
+  "budget_timing_records": 216,
+  "v21_summary": {
+    "scores": 336,
+    "ap_exceed": 42,
+    "auc_exceed": 26,
+    "old_ap_exceed": 31,
+    "auc_original": 14,
+    "auc_bounded": 12,
+    "mean_envelope_reduction": 0.16344640210084252,
+    "exact_groups": 49,
+    "cert_groups": 37,
+    "identical_objects": 1343,
+    "certified_pairs": 2333373,
+    "fallback_kd": 840,
+    "fallback_ball": 840,
+    "timing_faster": 14,
+    "fast_10x_small_loss": 6,
+    "nondominated": 11,
+    "timed_dominated": [
+      {
+        "source": "airfoil",
+        "protocol": "original",
+        "dominating_methods": "kd128"
+      },
+      {
+        "source": "parkinson",
+        "protocol": "bounded",
+        "dominating_methods": "kd128"
+      },
+      {
+        "source": "parkinson",
+        "protocol": "original",
+        "dominating_methods": "kd128"
+      },
+      {
+        "source": "yacht",
+        "protocol": "bounded",
+        "dominating_methods": "kd128;point_balltree;point_brute"
+      },
+      {
+        "source": "yacht",
+        "protocol": "original",
+        "dominating_methods": "kd128;point_brute"
+      }
+    ],
+    "ball_wins": 5,
+    "ball_ties": 2,
+    "ball_losses": 41,
+    "flow_delta": -0.14012136252355878,
+    "flow_wins": 14,
+    "flow_bg_wins": 2,
+    "flow_W": 9.0,
+    "flow_p": 0.25,
+    "flow_LOO": [
+      -0.2032923841249998,
+      -0.04733325534196431
+    ]
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scope": "Archived vector and aggregate recomputation; not fresh fitting, not hardware timing replication."
+}
